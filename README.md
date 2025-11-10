@@ -1,4 +1,4 @@
-# Mental Support Chatbot App
+# Mind Care Chatbot App
 
 This Streamlit app implements a Mental Support Chatbot using the Google Generative AI model. The chatbot provides a listening ear and support for mental well-being, responding to user inputs with empathy and understanding.
 
